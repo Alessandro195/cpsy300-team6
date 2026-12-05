@@ -3,7 +3,7 @@ name: Build and deploy
 on:
   push:
     branches: [main]
-    paths-ignore: [ "api/**", ".github/workflows/deploy-api.yml" ]
+    paths-ignore: ["api/**", ".github/workflows/deploy-api.yml"]
   workflow_dispatch:
 
 permissions:
@@ -13,7 +13,7 @@ permissions:
 env:
   ACR_NAME: acrrcosy300team6
   RESOURCE_GROUP: rg-cpsy300-project-team6
-  CONTAINERAPP: ca-recipes-team6
+  CONTAINERAPP: ca-recipes-team6-wp
 
 jobs:
   build-and-deploy:
