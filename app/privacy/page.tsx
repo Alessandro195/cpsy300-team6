@@ -14,7 +14,6 @@ export default function PrivacyPage() {
       <h1 className="text-3xl font-bold">Privacy</h1>
 
       <p className="rounded border border-amber-300 bg-amber-50 p-3 text-sm">
-        [DELETE THIS BOX when every square-bracket part below is replaced.]
       </p>
 
       <p>
