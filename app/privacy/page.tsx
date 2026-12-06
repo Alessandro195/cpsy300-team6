@@ -13,9 +13,6 @@ export default function PrivacyPage() {
       </Link>
       <h1 className="text-3xl font-bold">Privacy</h1>
 
-      <p className="rounded border border-amber-300 bg-amber-50 p-3 text-sm">
-      </p>
-
       <p>
         This site is run by Group 6 (Gavin Helboe, Alessandro Pirela Leal,
         Xander Mulligan) as a student project at SAIT. Run as a business in
